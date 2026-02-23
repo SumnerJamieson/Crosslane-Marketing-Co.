@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crosslane Marketing Co.</title>
+    <meta name="description" content="Crosslane Marketing Co. builds disciplined growth systems for businesses that want results, not noise." />
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #1e293b;
+            --accent: #cbd5e1;
+            --light: #f8fafc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: var(--light);
+            color: var(--primary);
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 3rem 1.5rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            max-width: 700px;
+            margin-top: 1rem;
+            color: var(--accent);
+        }
+
+        nav {
+            margin-top: 2rem;
+        }
+
+        nav a {
+            color: var(--accent);
+            text-decoration: none;
+            margin-right: 1.5rem;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 4rem 1.5rem;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        section p {
+            max-width: 800px;
+            margin-bottom: 1.5rem;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border: 1px solid var(--accent);
+        }
+
+        .service-card h3 {
+            margin-bottom: 0.5rem;
+        }
+
+        .cta {
+            background: var(--secondary);
+            color: white;
+            text-align: center;
+            padding: 4rem 1.5rem;
+        }
+
+        .cta h2 {
+            margin-bottom: 1rem;
+        }
+
+        .cta a {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.75rem 2rem;
+            background: white;
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            background: var(--primary);
+            color: var(--accent);
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Crosslane Marketing Co.</h1>
+    <p>
+        We build disciplined marketing systems at the intersection of strategy, data, and execution.
+        No fluff. No noise. Just growth that compounds.
+    </p>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about">
+    <h2>About Crosslane</h2>
+    <p>
+        Crosslane Marketing Co. exists for businesses that are done gambling on trends.
+        We work with operators, founders, and teams who want clarity, structure, and
+        measurable results.
+    </p>
+    <p>
+        Our name reflects our philosophy: real growth happens at intersections—brand and performance,
+        creativity and systems, instinct and data.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Services</h2>
+    <div class="services">
+        <div class="service-card">
+            <h3>Growth Strategy</h3>
+            <p>
+                Market positioning, offer design, funnel architecture, and go-to-market planning.
+            </p>
+        </div>
+        <div class="service-card">
+            <h3>Paid Media</h3>
+            <p>
+                Disciplined ad systems across search, social, and retargeting—built to scale profitably.
+            </p>
+        </div>
+        <div class="service-card">
+            <h3>Content & Messaging</h3>
+            <p>
+                Clear messaging frameworks, conversion copy, and content systems that drive action.
+            </p>
+        </div>
+        <div class="service-card">
+            <h3>Analytics & Optimization</h3>
+            <p>
+                Tracking, attribution, and continuous optimization based on real performance data.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="process">
+    <h2>Our Process</h2>
+    <p><strong>1. Diagnose</strong> — We identify what actually drives revenue in your business.</p>
+    <p><strong>2. Design</strong> — We build systems around those drivers.</p>
+    <p><strong>3. Deploy</strong> — Execution with discipline and speed.</p>
+    <p><strong>4. Refine</strong> — Iterate based on data, not opinion.</p>
+</section>
+
+<section class="cta" id="contact">
+    <h2>Ready to Build Something That Lasts?</h2>
+    <p>
+        If you're serious about growth and tired of guessing, let's talk.
+    </p>
+    <a href="mailto:contact@crosslanemarketing.com">Contact Us</a>
+</section>
+
+<footer>
+    © 2026 Crosslane Marketing Co. All rights reserved.
+</footer>
+
+</body>
+</html>
